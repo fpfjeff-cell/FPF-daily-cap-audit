@@ -1,65 +1,10 @@
 {
-  "date": "2026-11-29",
-  "status": "incomplete",
-  "games_identified": 9,
+  "date": "2026-12-01",
+  "status": "no_games",
+  "games_identified": 0,
   "games_audited": 0,
   "violations": [],
   "games": [],
-  "unverified": [
-    {
-      "match_id": 48073,
-      "home": "Idaho Udapimps",
-      "visitor": "EZW",
-      "error": "Unknown cap mapping for setup division 988"
-    },
-    {
-      "match_id": 48078,
-      "home": "Les Blue Balls",
-      "visitor": "No Punt Intended",
-      "error": "Unknown cap mapping for setup division 1001"
-    },
-    {
-      "match_id": 48079,
-      "home": "La caisse de 12 en rabais",
-      "visitor": "Flagmingos",
-      "error": "Unknown cap mapping for setup division 1001"
-    },
-    {
-      "match_id": 48074,
-      "home": "OneStop",
-      "visitor": "Hard 6",
-      "error": "Unknown cap mapping for setup division 988"
-    },
-    {
-      "match_id": 48077,
-      "home": "The Young & The Restless",
-      "visitor": "Softies",
-      "error": "Unknown cap mapping for setup division 1001"
-    },
-    {
-      "match_id": 48080,
-      "home": "The Woo\u2019s",
-      "visitor": "Catch My Balls",
-      "error": "Unknown cap mapping for setup division 1001"
-    },
-    {
-      "match_id": 48075,
-      "home": "Braves",
-      "visitor": "Fins Up",
-      "error": "Unknown cap mapping for setup division 988"
-    },
-    {
-      "match_id": 48076,
-      "home": "Vultures",
-      "visitor": "Mixed Signals",
-      "error": "Unknown cap mapping for setup division 988"
-    },
-    {
-      "match_id": 48081,
-      "home": "Wolfpack",
-      "visitor": "ONYX",
-      "error": "Unknown cap mapping for setup division 996"
-    }
-  ],
-  "generated_at": "2026-11-30T21:59:02.399809-05:00"
+  "unverified": [],
+  "generated_at": "2026-12-02T06:10:55.665736-05:00"
 }
