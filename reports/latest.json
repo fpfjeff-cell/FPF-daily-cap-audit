@@ -1,10 +1,47 @@
 {
-  "date": "2026-12-01",
-  "status": "no_games",
-  "games_identified": 0,
+  "date": "2026-12-02",
+  "status": "incomplete",
+  "games_identified": 6,
   "games_audited": 0,
   "violations": [],
   "games": [],
-  "unverified": [],
-  "generated_at": "2026-12-02T06:10:55.665736-05:00"
+  "unverified": [
+    {
+      "match_id": 48092,
+      "home": "MTL Lady Mavs",
+      "visitor": "The Originals",
+      "error": "Unknown cap mapping for setup division 996"
+    },
+    {
+      "match_id": 48093,
+      "home": "Flagaholics",
+      "visitor": "Obsidian",
+      "error": "Unknown cap mapping for setup division 996"
+    },
+    {
+      "match_id": 48094,
+      "home": "TROUBLE IN PARADISE",
+      "visitor": "Phoenix",
+      "error": "Unknown cap mapping for setup division 996"
+    },
+    {
+      "match_id": 48097,
+      "home": "GVO",
+      "visitor": "Wolfpack",
+      "error": "Unknown cap mapping for setup division 996"
+    },
+    {
+      "match_id": 48095,
+      "home": "Double Dip",
+      "visitor": "All Day Every Day",
+      "error": "Unknown cap mapping for setup division 998"
+    },
+    {
+      "match_id": 48096,
+      "home": "Mixtologue",
+      "visitor": "No Pads, No Helmets, Just Ballz",
+      "error": "Unknown cap mapping for setup division 998"
+    }
+  ],
+  "generated_at": "2026-12-03T10:15:24.033234-05:00"
 }
