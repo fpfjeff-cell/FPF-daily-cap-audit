@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "status": "incomplete",
+  "games_identified": 23,
+  "games_audited": 0,
+  "violations": [],
+  "games": [],
+  "unverified": [
+    {
+      "match_id": 48098,
+      "home": "The Merge",
+      "visitor": "Lego My Flag",
+      "error": "Unknown cap mapping for setup division 997"
+    },
+    {
+      "match_id": 48101,
+      "home": "Tea Party",
+      "visitor": "Mismatch",
+      "error": "Unknown cap mapping for setup division 997"
+    },
+    {
+      "match_id": 48104,
+      "home": "Jagerbomb",
+      "visitor": "The Penetrators",
+      "error": "Unknown cap mapping for setup division 990"
+    },
+    {
+      "match_id": 48102,
+      "home": "Fitsquad",
+      "visitor": "All Day Every Day",
+      "error": "Unknown cap mapping for setup division 998"
+    },
+    {
+      "match_id": 48105,
+      "home": "Friends and Family",
+      "visitor": "Super Troopers",
+      "error": "Unknown cap mapping for setup division 991"
+    },
+    {
+      "match_id": 48099,
+      "home": "Ranceurs",
+      "visitor": "Win Diesel",
+      "error": "Unknown cap mapping for setup division 990"
+    },
+    {
+      "match_id": 48106,
+      "home": "Kamikaze",
+      "visitor": "No Pads, No Helmets, Just Ballz",
+      "error": "Unknown cap mapping for setup division 998"
+    },
+    {
+      "match_id": 48103,
+      "home": "Brutes",
+      "visitor": "Chaos",
+      "error": "Unknown cap mapping for setup division 995"
+    },
+    {
+      "match_id": 48100,
+      "home": "Braves",
+      "visitor": "Hard 6",
+      "error": "Unknown cap mapping for setup division 988"
+    },
+    {
+      "match_id": 48112,
+      "home": "Angels",
+      "visitor": "Back That Pass Up",
+      "error": "Unknown cap mapping for setup division 999"
+    },
+    {
+      "match_id": 48108,
+      "home": "Hard 10",
+      "visitor": "EZW",
+      "error": "Unknown cap mapping for setup division 993"
+    },
+    {
+      "match_id": 48121,
+      "home": "Vicks Doghouse",
+      "visitor": "Frenza's Bush",
+      "error": "Unknown cap mapping for setup division 992"
+    },
+    {
+      "match_id": 48118,
+      "home": "GVO",
+      "visitor": "TROUBLE IN PARADISE",
+      "error": "Unknown cap mapping for setup division 996"
+    },
+    {
+      "match_id": 48119,
+      "home": "MTL Lady Mavs",
+      "visitor": "Flagaholics",
+      "error": "Unknown cap mapping for setup division 996"
+    },
+    {
+      "match_id": 48109,
+      "home": "Idaho Udapimps",
+      "visitor": "Vultures",
+      "error": "Unknown cap mapping for setup division 988"
+    },
+    {
+      "match_id": 48113,
+      "home": "The Hustlers",
+      "visitor": "Alessia's",
+      "error": "Unknown cap mapping for setup division 994"
+    },
+    {
+      "match_id": 48116,
+      "home": "Jamaican Bobsled Team",
+      "visitor": "B-Zangers",
+      "error": "Unknown cap mapping for setup division 992"
+    },
+    {
+      "match_id": 48122,
+      "home": "Flagmaprix",
+      "visitor": "United Nations of Touchdowns",
+      "error": "Unknown cap mapping for setup division 999"
+    },
+    {
+      "match_id": 48115,
+      "home": "The Woo\u2019s",
+      "visitor": "Flagmingos",
+      "error": "Unknown cap mapping for setup division 1001"
+    },
+    {
+      "match_id": 48114,
+      "home": "Les Petites Carottes",
+      "visitor": "KGP",
+      "error": "Unknown cap mapping for setup division 989"
+    },
+    {
+      "match_id": 48110,
+      "home": "Bruins",
+      "visitor": "Idaho Udapimps",
+      "error": "Unknown cap mapping for setup division 989"
+    },
+    {
+      "match_id": 48120,
+      "home": "Aladeen FC",
+      "visitor": "Tops\u2019n Tops",
+      "error": "Unknown cap mapping for setup division 991"
+    },
+    {
+      "match_id": 48117,
+      "home": "Les Blue Balls",
+      "visitor": "Softies",
+      "error": "Unknown cap mapping for setup division 1001"
+    }
+  ],
+  "generated_at": "2026-12-07T21:28:40.401978-05:00"
+}
