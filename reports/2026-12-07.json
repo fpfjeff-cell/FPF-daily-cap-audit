@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "status": "incomplete",
+  "games_identified": 6,
+  "games_audited": 0,
+  "violations": [],
+  "games": [],
+  "unverified": [
+    {
+      "match_id": 48123,
+      "home": "Braves",
+      "visitor": "Hard 10",
+      "error": "Unknown cap mapping for setup division 993"
+    },
+    {
+      "match_id": 48126,
+      "home": "Vultures",
+      "visitor": "MTL MAGIC",
+      "error": "Unknown cap mapping for setup division 993"
+    },
+    {
+      "match_id": 48124,
+      "home": "Boof Squad",
+      "visitor": "Junkyard Dogs",
+      "error": "Unknown cap mapping for setup division 994"
+    },
+    {
+      "match_id": 48127,
+      "home": "Gridiron Elite",
+      "visitor": "The Hustlers",
+      "error": "Unknown cap mapping for setup division 994"
+    },
+    {
+      "match_id": 48125,
+      "home": "Air Buds",
+      "visitor": "Activated",
+      "error": "Unknown cap mapping for setup division 1000"
+    },
+    {
+      "match_id": 48128,
+      "home": "Touski",
+      "visitor": "Shark Attack",
+      "error": "Unknown cap mapping for setup division 1000"
+    }
+  ],
+  "generated_at": "2026-12-08T18:44:00.050181-05:00"
+}
